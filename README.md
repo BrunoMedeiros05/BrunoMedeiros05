@@ -1,16 +1,18 @@
-## Hi there 👋
+### Olá, eu sou o Bruno! 👋
 
-<!--
-**BrunoMedeiros05/BrunoMedeiros05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Full Stack Developer | Python, Java & JavaScript**
 
-Here are some ideas to get you started:
+Sou um desenvolvedor focado em resolver problemas reais de negócio através de código. Especialista em transformar processos manuais em automação eficiente e interfaces funcionais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 **No momento estou focado em:**
+* Automação de processos e tratamento de dados (ETL) com **Python**.
+* Desenvolvimento de sistemas robustos e integrações com **Java**.
+* Criação de soluções completas de ponta a ponta (Full Stack).
+
+🛠️ **Minhas Ferramentas:**
+* **Linguagens:** Python 🐍, Java ☕, JavaScript 🌐
+* **Dados:** SQL, Automação
+* **Controle:** Git & GitHub
+
+📫 **Vamos conectar?**
+* 💼 [Meu LinkedIn](www.linkedin.com/in/bruno-medeiros-de-lima-6632322a1)
